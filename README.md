@@ -106,7 +106,7 @@ Solves the two classic empirical distortions in online food delivery datasets:
 ## 📁 File Structure
 
 ```
-VISU_proj/
+Final/
 │
 ├── app/
 │   ├── index.html            # Main single-page application dashboard
